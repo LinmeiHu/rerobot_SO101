@@ -1,0 +1,311 @@
+{
+  "source": "so101_pick_place_top_wrist_20261201_220024_413195",
+  "fps": 30,
+  "original_frames": 21256,
+  "retained_frames": 18221,
+  "terminal_band": 1.5,
+  "min_terminal_frames": 18,
+  "kept_terminal_frames": 9,
+  "episodes": [
+    {
+      "episode": 0,
+      "original": 655,
+      "retained": 572,
+      "removed": 83
+    },
+    {
+      "episode": 1,
+      "original": 608,
+      "retained": 527,
+      "removed": 81
+    },
+    {
+      "episode": 2,
+      "original": 452,
+      "retained": 379,
+      "removed": 73
+    },
+    {
+      "episode": 3,
+      "original": 531,
+      "retained": 425,
+      "removed": 106
+    },
+    {
+      "episode": 4,
+      "original": 523,
+      "retained": 465,
+      "removed": 58
+    },
+    {
+      "episode": 5,
+      "original": 613,
+      "retained": 521,
+      "removed": 92
+    },
+    {
+      "episode": 6,
+      "original": 585,
+      "retained": 543,
+      "removed": 42
+    },
+    {
+      "episode": 7,
+      "original": 487,
+      "retained": 402,
+      "removed": 85
+    },
+    {
+      "episode": 8,
+      "original": 486,
+      "retained": 413,
+      "removed": 73
+    },
+    {
+      "episode": 9,
+      "original": 473,
+      "retained": 417,
+      "removed": 56
+    },
+    {
+      "episode": 10,
+      "original": 426,
+      "retained": 365,
+      "removed": 61
+    },
+    {
+      "episode": 11,
+      "original": 433,
+      "retained": 336,
+      "removed": 97
+    },
+    {
+      "episode": 12,
+      "original": 422,
+      "retained": 365,
+      "removed": 57
+    },
+    {
+      "episode": 13,
+      "original": 372,
+      "retained": 308,
+      "removed": 64
+    },
+    {
+      "episode": 14,
+      "original": 439,
+      "retained": 378,
+      "removed": 61
+    },
+    {
+      "episode": 15,
+      "original": 480,
+      "retained": 404,
+      "removed": 76
+    },
+    {
+      "episode": 16,
+      "original": 395,
+      "retained": 333,
+      "removed": 62
+    },
+    {
+      "episode": 17,
+      "original": 412,
+      "retained": 349,
+      "removed": 63
+    },
+    {
+      "episode": 18,
+      "original": 384,
+      "retained": 333,
+      "removed": 51
+    },
+    {
+      "episode": 19,
+      "original": 341,
+      "retained": 296,
+      "removed": 45
+    },
+    {
+      "episode": 20,
+      "original": 317,
+      "retained": 263,
+      "removed": 54
+    },
+    {
+      "episode": 21,
+      "original": 382,
+      "retained": 313,
+      "removed": 69
+    },
+    {
+      "episode": 22,
+      "original": 451,
+      "retained": 398,
+      "removed": 53
+    },
+    {
+      "episode": 23,
+      "original": 359,
+      "retained": 312,
+      "removed": 47
+    },
+    {
+      "episode": 24,
+      "original": 350,
+      "retained": 290,
+      "removed": 60
+    },
+    {
+      "episode": 25,
+      "original": 329,
+      "retained": 280,
+      "removed": 49
+    },
+    {
+      "episode": 26,
+      "original": 471,
+      "retained": 412,
+      "removed": 59
+    },
+    {
+      "episode": 27,
+      "original": 371,
+      "retained": 324,
+      "removed": 47
+    },
+    {
+      "episode": 28,
+      "original": 356,
+      "retained": 306,
+      "removed": 50
+    },
+    {
+      "episode": 29,
+      "original": 363,
+      "retained": 309,
+      "removed": 54
+    },
+    {
+      "episode": 30,
+      "original": 416,
+      "retained": 376,
+      "removed": 40
+    },
+    {
+      "episode": 31,
+      "original": 356,
+      "retained": 300,
+      "removed": 56
+    },
+    {
+      "episode": 32,
+      "original": 402,
+      "retained": 346,
+      "removed": 56
+    },
+    {
+      "episode": 33,
+      "original": 319,
+      "retained": 269,
+      "removed": 50
+    },
+    {
+      "episode": 34,
+      "original": 368,
+      "retained": 283,
+      "removed": 85
+    },
+    {
+      "episode": 35,
+      "original": 366,
+      "retained": 343,
+      "removed": 23
+    },
+    {
+      "episode": 36,
+      "original": 383,
+      "retained": 335,
+      "removed": 48
+    },
+    {
+      "episode": 37,
+      "original": 361,
+      "retained": 296,
+      "removed": 65
+    },
+    {
+      "episode": 38,
+      "original": 485,
+      "retained": 438,
+      "removed": 47
+    },
+    {
+      "episode": 39,
+      "original": 477,
+      "retained": 432,
+      "removed": 45
+    },
+    {
+      "episode": 40,
+      "original": 397,
+      "retained": 349,
+      "removed": 48
+    },
+    {
+      "episode": 41,
+      "original": 380,
+      "retained": 327,
+      "removed": 53
+    },
+    {
+      "episode": 42,
+      "original": 452,
+      "retained": 366,
+      "removed": 86
+    },
+    {
+      "episode": 43,
+      "original": 403,
+      "retained": 337,
+      "removed": 66
+    },
+    {
+      "episode": 44,
+      "original": 502,
+      "retained": 457,
+      "removed": 45
+    },
+    {
+      "episode": 45,
+      "original": 382,
+      "retained": 314,
+      "removed": 68
+    },
+    {
+      "episode": 46,
+      "original": 320,
+      "retained": 279,
+      "removed": 41
+    },
+    {
+      "episode": 47,
+      "original": 404,
+      "retained": 365,
+      "removed": 39
+    },
+    {
+      "episode": 48,
+      "original": 397,
+      "retained": 351,
+      "removed": 46
+    },
+    {
+      "episode": 49,
+      "original": 420,
+      "retained": 320,
+      "removed": 100
+    }
+  ]
+}
