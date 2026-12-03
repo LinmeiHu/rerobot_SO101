@@ -1,0 +1,49 @@
+{
+  "dataset": "datasets/so101_pick_place_top_wrist_clean50",
+  "fps": 30,
+  "video_frames_decoded": {
+    "top": 18221,
+    "wrist": 18221
+  },
+  "episodes": 50,
+  "joint_rows": 18221,
+  "max_adjacent_joint_jump": {
+    "observation.state": [
+      1.934,
+      3.077,
+      3.253,
+      6.593,
+      2.901,
+      2.966
+    ],
+    "action": [
+      2.286,
+      5.099,
+      4.484,
+      5.89,
+      4.571,
+      9.069
+    ]
+  },
+  "joint_names": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "holdout_episodes": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29,
+    34,
+    39,
+    44,
+    49
+  ],
+  "source_terminal_frames_removed": 3035
+}

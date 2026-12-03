@@ -1,0 +1,33 @@
+{
+  "status": "error",
+  "trace": [],
+  "torque_off": null,
+  "guidance": {
+    "reference_episode": 9,
+    "reference_grasp_frame": 253
+  },
+  "joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "start": [
+    -16.825862884521484,
+    -99.32603454589844,
+    93.51934814453125,
+    55.01285171508789,
+    -7.057386875152588,
+    1.101694941520691
+  ],
+  "error": "\u5f53\u524d\u59ff\u52bf\u4e0d\u5728\u8fd1\u671f\u793a\u8303\u7684\u8d77\u59cb\u4f4d\u7f6e\u9644\u8fd1 [-16.799999237060547, -99.30000305175781, 93.5, 55.0, -7.099999904632568, 1.100000023841858]",
+  "camera_samples": [
+    {
+      "t": 0,
+      "top": "0000_top.jpg",
+      "wrist": "0000_wrist.jpg"
+    }
+  ]
+}
